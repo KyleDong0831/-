@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+vault.json
+總庫.db

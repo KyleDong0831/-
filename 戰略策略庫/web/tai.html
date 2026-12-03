@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>策略庫・情報台</title>
+<link rel="stylesheet" href="/tai_se.css">
+<link rel="stylesheet" href="/tai.css">
+</head>
+<body>
+<div class="ban">
+  <span class="ban-l">策略庫<i>／</i>本機調閱<i>／</i>不出庫</span>
+  <span class="ban-m" id="ban-file">點庫中</span>
+  <span class="ban-r"><span id="ban-count"></span><span id="ban-clock"></span></span>
+</div>
+
+<header class="cmd">
+  <button class="mark" id="home" type="button" title="回入口">台</button>
+  <label class="q">
+    <span class="pr" aria-hidden="true">&gt;</span>
+    <input id="q" type="text" autocomplete="off" spellcheck="false" aria-label="找卷"
+      placeholder="找卷：直接打字，或 架:人　朝:戰國　模:制　留:留　收:候朱">
+    <span class="qn" id="qn"></span><kbd>/</kbd>
+  </label>
+  <nav class="tools">
+    <button type="button" id="b-back" title="上一卷 [">‹</button>
+    <button type="button" id="b-fwd" title="下一卷 ]">›</button>
+    <button type="button" id="b-cmp" title="釘住這一卷，再開一卷並排看 (d)">對照</button>
+    <button type="button" id="b-path" title="這一卷到另一卷隔幾手 (p)">路徑</button>
+    <button type="button" id="b-ban" title="換班：宣德、夜、日 (t)">班</button>
+    <button type="button" id="b-help" title="鍵盤 (?)">鍵</button>
+    <a href="/" title="回原來的門下直房">舊門</a>
+  </nav>
+</header>
+
+<main class="desk" id="desk">
+  <aside class="roster" aria-label="名冊">
+    <div class="facets" id="facets"></div>
+    <div class="sortrow">
+      <span id="rcount">0 卷</span>
+      <span class="sorts" id="sorts">
+        <button type="button" data-s="連" aria-pressed="true">連</button>
+        <button type="button" data-s="名" aria-pressed="false">名</button>
+        <button type="button" data-s="近" aria-pressed="false">近</button>
+      </span>
+    </div>
+    <div class="rows" id="rows" tabindex="0"><div class="rows-in" id="rows-in"><div class="rows-sl" id="rows-sl"></div></div></div>
+  </aside>
+  <div class="grip" data-g="w1" title="拖動調寬"></div>
+  <section class="file" id="file" aria-label="卷宗" tabindex="-1"><p class="boot">點庫中。兩千多張卡一次讀進來，之後翻卷不再等。</p></section>
+  <div class="grip" data-g="w3" title="拖動調寬"></div>
+  <aside class="intel" aria-label="連線">
+    <div class="gbox"><div class="gcap"><span id="gcap">連線</span><span class="glegend" id="glegend"></span></div><svg id="graph" viewBox="-270 -200 540 400" role="img" aria-label="這一卷的連線圖"></svg></div>
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <div class="tabbody" id="tabbody"></div>
+  </aside>
+</main>
+
+<footer class="stat">
+  <span class="trail" id="trail"></span>
+  <span class="msg" id="msg"></span>
+  <span class="keys"><kbd>/</kbd>找　<kbd>j</kbd><kbd>k</kbd>上下　<kbd>[</kbd><kbd>]</kbd>前後卷　<kbd>d</kbd>對照　<kbd>p</kbd>路徑　<kbd>t</kbd>班</span>
+</footer>
+
+<div class="peek" id="peek" hidden></div>
+<div class="help" id="help" hidden>
+  <div class="help-in">
+    <h2>鍵盤</h2>
+    <dl>
+      <dt><kbd>/</kbd> 或 <kbd>Ctrl</kbd><kbd>K</kbd></dt><dd>找卷。打字就篩，<kbd>↓</kbd><kbd>↑</kbd> 選，<kbd>Enter</kbd> 開。</dd>
+      <dt><kbd>j</kbd> <kbd>k</kbd></dt><dd>名冊下一卷、上一卷，直接開。</dd>
+      <dt><kbd>[</kbd> <kbd>]</kbd></dt><dd>調閱紀錄往回、往前。</dd>
+      <dt><kbd>d</kbd></dt><dd>對照：釘住這一卷，再開的那一卷排在右邊，右欄列兩卷共同連到的卡。再按一次收。</dd>
+      <dt><kbd>p</kbd></dt><dd>路徑：按了之後開哪一卷，就算這一卷到它隔幾手、經過誰。</dd>
+      <dt><kbd>1</kbd>–<kbd>4</kbd></dt><dd>右欄換頁。</dd>
+      <dt><kbd>t</kbd></dt><dd>換班：宣德班、夜班、日班。</dd>
+      <dt><kbd>Esc</kbd></dt><dd>收掉對照、路徑、這張表。</dd>
+    </dl>
+    <h2>篩法</h2>
+    <dl>
+      <dt>架:人</dt><dd>哪一架。人、局、制、策、書、文、醫、言、器、系統學。</dd>
+      <dt>朝:戰國</dt><dd>卡上的標籤，朝代、國別、學派都算。</dd>
+      <dt>模:制</dt><dd>十五模組哪一個：勢兵奇克地糧調法御諫局變制引醫。</dd>
+      <dt>留:留</dt><dd>他立的制度留沒留下：留、沒留、兩說、卡沒寫、無制。</dd>
+      <dt>收:候朱</dt><dd>系統學收不收：人物誌、候朱、掛事、不收。</dd>
+    </dl>
+    <p class="help-x">按 <kbd>Esc</kbd> 關</p>
+  </div>
+</div>
+<script src="/tai.js"></script>
+</body>
+</html>

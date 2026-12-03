@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>醫示</title>
+<!-- 生成物：工坊/_yi_shi_build.py 出。不手改。相卡：工坊/_無相_醫示_相.md -->
+<style>
+:root{--ya:#EFE6D0;--shuang:#283C09;--dan:#D4642E;--dian:#465E94;
+--q:clamp(26px,2.9vw,42px);--l2:clamp(17px,1.86vw,27px);--l3:clamp(13px,1.05vw,16px);--l4:clamp(12px,.8vw,13px)}
+*{box-sizing:border-box}
+html{scroll-snap-type:y proximity}
+/* 紙紋墊在最底：纖維在紙裡，不磨在字上 */
+body{margin:0;color:var(--shuang);background:var(--ya) url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0.157 0 0 0 0 0.235 0 0 0 0 0.035 0 0 0 -.32 .21'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23n)'/%3E%3C/svg%3E") 0 0/260px;
+font-family:"Noto Serif TC","Source Han Serif TC","Songti TC","PMingLiU","MingLiU",serif;line-height:1.6}
+a{color:inherit;text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--shuang) 35%,transparent)}
+a:hover{border-bottom-color:var(--shuang)}
+.screen{position:relative;isolation:isolate;min-height:100vh;height:auto;padding:6vh 7% 4vh;display:flex;flex-direction:column;
+scroll-snap-align:start;overflow:hidden}
+/* 紙吃墨：濃處聚在字心，邊上被紙纖維咬散；百草霜與靛花在邊上相滲。主句的墨只貼字身，不拖到右邊空處 */
+.q,.fig{position:relative}
+/* 遮罩一張大紙、不鋪磚：沒有接縫的直邊。每頁取景不同，咬出來的形就不同 */
+.q::before,.fig::before{content:"";position:absolute;z-index:-1;pointer-events:none;
+-webkit-mask:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='900'%3E%3Cfilter id='b' x='0' y='0' width='100%' height='100%'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.011 .017' numOctaves='4' seed='3'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='2.4' intercept='-.55'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23b)'/%3E%3C/svg%3E") var(--qm,50% 50%)/cover no-repeat;mask:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='900'%3E%3Cfilter id='b' x='0' y='0' width='100%' height='100%'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.011 .017' numOctaves='4' seed='3'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='linear' slope='2.4' intercept='-.55'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23b)'/%3E%3C/svg%3E") var(--qm,50% 50%)/cover no-repeat}
+.fig::before{-webkit-mask-position:var(--fm,50% 50%);mask-position:var(--fm,50% 50%)}
+.q::before{inset:-1.6em -1.6em -1.9em -1.4em;filter:blur(14px);background:
+radial-gradient(var(--qs,24% 40%) at var(--q1,30% 52%),color-mix(in srgb,var(--shuang) 24%,transparent),color-mix(in srgb,var(--shuang) 9%,transparent) 44%,transparent 80%),
+radial-gradient(closest-side at var(--q2,64% 46%),color-mix(in srgb,var(--shuang) 13%,transparent),transparent 60%),
+radial-gradient(closest-side at var(--q3,46% 66%),color-mix(in srgb,var(--dian) 16%,transparent),transparent 58%)}
+/* 圖下的墨只聚在圖心、滲一點靛到左下；不在空處另落一團 */
+.fig::before{inset:-18% -8%;filter:blur(20px);background:
+radial-gradient(closest-side at 46% 50%,color-mix(in srgb,var(--shuang) 13%,transparent),color-mix(in srgb,var(--shuang) 5%,transparent) 45%,transparent 72%),
+radial-gradient(closest-side at 20% 76%,color-mix(in srgb,var(--dian) 14%,transparent),transparent 62%)}
+.folio{margin:0 0 3vh;font-size:var(--l4);letter-spacing:.3em;opacity:.62}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.q{font-size:var(--q);font-weight:700;line-height:1.45;margin:0 0 4vh;letter-spacing:.04em;width:fit-content;max-width:24em;transition:opacity .7s}
+.bridge{font-size:var(--l3);margin:4vh 0 0;letter-spacing:.06em;max-width:36em;opacity:.86}
+.src{margin-top:3vh;padding-top:1.6vh;border-top:1px solid color-mix(in srgb,var(--shuang) 22%,transparent);font-size:var(--l4);line-height:1.7}
+.src p{margin:0}.src .s1{font-size:var(--l3)}
+.src .s2{display:flex;flex-wrap:wrap;gap:.4em 2.2em;opacity:.8}
+.note{margin-top:.6em;opacity:.5}.note summary{cursor:pointer;list-style:none}.note summary::-webkit-details-marker{display:none}
+.note p{margin:.4em 0 0;overflow-wrap:anywhere}
+/* 三拍：1 指尺，2 指差，3 指裁。字一直在，第一拍只是還沒上色 */
+.dian{color:var(--dian);transition:color .6s}
+.screen[data-beat="1"] .dian{color:var(--shuang)}
+.screen[data-beat="1"] .stop,.screen[data-beat="2"] .stop{opacity:.22}
+/* 黃丹只做小印，全卷同一種印。字先在（墨），第二拍印才落：框與丹色一起壓下 */
+.seal{display:inline-block;border:1.5px solid var(--dan);padding:.04em .22em;line-height:1.2;border-radius:2px;margin:0 .12em;
+color:var(--dan);font-weight:700;transform:rotate(var(--tilt,-2deg));
+box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--dan) 12%,transparent);
+transition:color .5s,border-color .5s,box-shadow .5s,transform .7s cubic-bezier(.2,1.6,.4,1)}
+.screen[data-beat="1"] .seal{color:var(--shuang);border-color:transparent;box-shadow:none;transform:rotate(0) scale(1.08)}
+/* 無相頁：頁一句放在上三分之一，橋沉到頁底，中間的空是隔開的；頁九句沉底 */
+.kan{font-size:var(--l2);margin:0;letter-spacing:.1em}
+.k-top .body{justify-content:flex-start;padding-top:24vh}
+.k-top .q{max-width:15em;font-size:calc(var(--q)*1.24);margin-bottom:3.4vh}
+.k-top .kan{padding-left:.2em}
+.k-top .bridge{margin-top:auto;padding-top:8vh}
+.k-sink .body{justify-content:flex-end;padding-bottom:2vh;padding-left:18%}
+.k-sink .lead9{margin:0 0 3vh}
+.k-sink .cite{font-size:var(--l3);margin:1.2vh 0 0;opacity:.8}
+.k-sink .q{font-size:calc(var(--q)*1.18);margin:0;max-width:none}
+.k-sink .bridge{margin-top:2.4vh}
+/* 表率 */
+.tb{border-collapse:collapse;width:100%;font-size:var(--l2)}
+.tb th,.tb td{text-align:left;padding:0 1.2em 0 0;border-bottom:1px solid color-mix(in srgb,var(--shuang) 18%,transparent);font-weight:400}
+.tb tbody th{font-weight:700;width:5em}
+.tb thead th{font-size:var(--l3);opacity:.7;padding-bottom:.6em}
+.six tbody tr{height:7.4vh}.six td:nth-child(2){width:7em}
+.ten{font-size:var(--l2)}.ten tbody tr{height:7vh}.ten tbody th{width:4em}
+.ten .x{font-size:var(--l3);margin-left:1.6em;letter-spacing:.06em}
+.ten .rest th{font-weight:400;font-size:var(--l3);letter-spacing:.1em;opacity:.7;width:auto;white-space:nowrap}
+.ten .rest td{font-size:var(--l3);opacity:.8}
+/* 對讀：框收進詞，兩扇同寬同高，貼著縫 */
+.duel{display:grid;grid-template-columns:1fr 9% 1fr;align-items:center;padding:2vh 0}
+.door{width:8.4em;font-size:var(--l2);border:1px solid color-mix(in srgb,var(--shuang) 38%,transparent);padding:1.4em 0 1.2em;
+display:flex;flex-direction:column;align-items:center;text-align:center}
+.door.l{justify-self:end}.door.r{justify-self:start}
+.door .k{margin:0;letter-spacing:.3em;padding-left:.3em}
+.door .f{font-size:calc(var(--q)*1.5);font-weight:700;margin:.12em 0;letter-spacing:.12em;padding-left:.12em;line-height:1.3}
+.door .t{margin:0;letter-spacing:.3em;padding-left:.3em;opacity:.8}
+.seam{display:flex;align-items:center;justify-content:center}
+.seal.v{writing-mode:vertical-rl;font-size:var(--l2);padding:.35em .12em;letter-spacing:.24em}
+.old{font-size:var(--l3);margin:3.4vh 0 0;opacity:.85;text-align:center}
+.old s{text-decoration-color:var(--dian);text-decoration-thickness:1.5px}
+.k-duel .bridge{align-self:center;text-align:center}
+/* 大數 */
+.bignum{display:flex;align-items:center;justify-content:center;gap:5%;min-height:36vh}
+.bignum .num{font-size:32vh;line-height:1;font-weight:700}
+.screen[data-beat="1"] .bignum .num{opacity:.2;transition:opacity .8s}
+.bignum .unit{font-size:var(--l2);display:flex;flex-direction:column;gap:.8em;align-items:flex-start}
+.bignum .unit .seal{font-size:calc(var(--l2)*1.3)}
+.bignum .unit small{font-size:var(--l4);opacity:.75}
+/* 承氣：序加原字，不共軸；三方一表，大柴胡進說明層 */
+.cheng{font-size:var(--l2)}
+.cheng thead th{white-space:nowrap;font-size:var(--l2);opacity:1;font-weight:700;vertical-align:bottom;padding-bottom:1vh}
+.cheng thead th.u{font-size:var(--l4);font-weight:400;opacity:.6}
+.cheng .rk{display:block;font-size:var(--l4);font-weight:400;opacity:.6;letter-spacing:.2em}
+.cheng thead .seal{margin-left:0}
+.cheng tbody tr{height:6.6vh}
+.cheng td.nil{opacity:.3}
+.cheng .in{font-style:normal;font-size:var(--l4);margin-left:.8em;letter-spacing:.12em;opacity:.8}
+.screen[data-beat="2"] .cheng td:not(.gone){opacity:.5}
+/* 全頁唯一防判錯的一句：跟表身同級，不埋成註腳 */
+.nobi{font-size:var(--l2);font-weight:700;margin:3vh 0 0;letter-spacing:.08em}
+/* 軸：一欄。亮的是錯位：寒無浮、熱無沉身量最大，兩極退成刻度 */
+.axis{display:flex;flex-direction:column;align-items:center;align-self:center;padding:1vh 0;width:min(420px,100%)}
+.axis p{margin:0;padding:0 0 0 .24em;letter-spacing:.24em;font-size:var(--l2);transition:opacity .6s,color .6s;text-align:center}
+.axis p+p::before{content:"";display:block;width:1.5px;height:2.2vh;margin:.6vh auto;background:var(--shuang);opacity:.55}
+.axis .pole{font-size:var(--l3);opacity:.6}
+.axis .on{font-size:var(--l3)}
+.axis .off{font-size:calc(var(--q)*1.05);font-weight:700;line-height:1.25}
+.axis .off small{font-size:.62em;margin-left:.4em;letter-spacing:.2em}
+.axis .mid{font-size:var(--l4);letter-spacing:.12em;opacity:.8}
+.axis .mid::after{content:"";display:block;width:8em;height:1px;margin:.6vh auto 0;background:var(--shuang);opacity:.5}
+.screen[data-beat="1"] .axis .mid,.screen[data-beat="2"] .axis .mid{opacity:.2}
+.axnote{text-align:center;margin:1.6vh 0 0;font-size:var(--l4);opacity:.7}
+.k-axis .bridge{align-self:center;text-align:center}
+/* 主從 */
+.lord{display:grid;grid-template-columns:65fr 35fr;gap:3%;min-height:34vh;align-items:stretch}
+.lord .main{padding:5vh 6%;border-right:1px solid color-mix(in srgb,var(--shuang) 24%,transparent);display:flex;flex-direction:column;justify-content:center}
+.lord .sub{padding:5vh 4%;display:flex;flex-direction:column;justify-content:center;transition:opacity .6s}
+.lord .tag{font-size:var(--l4);letter-spacing:.4em;opacity:.55;margin:0 0 1.4vh}
+.lord .lead{font-size:calc(var(--q)*.74);font-weight:700;margin:0;letter-spacing:.2em}
+.lord .lead2{font-size:var(--l3);font-weight:700;margin:0;letter-spacing:.2em}
+.lord .t{font-size:var(--l3);margin:1.4vh 0 0}
+.lord .sub .t{opacity:.85}
+.screen[data-beat="2"] .lord .sub{opacity:.4}
+@media (max-width:640px){
+ .screen{padding:5vh 16px 3vh}
+ .lord{grid-template-columns:1fr}.lord .main{border-right:0;border-bottom:1px solid color-mix(in srgb,var(--shuang) 24%,transparent)}
+ .bignum .num{font-size:22vh}
+ .duel{grid-template-columns:1fr 14% 1fr}.door{width:6.2em}
+ .cheng{font-size:var(--l3)}.cheng thead th{font-size:var(--l3)}.tb th,.tb td{padding-right:.5em}
+ .k-top .body{padding-top:9vh}
+ .k-sink .body{padding-left:0}
+}
+@media (prefers-reduced-motion:reduce){
+ *{transition:none!important;animation:none!important}html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<section class="screen k-solo k-top" id="p1" data-beat="3" data-static="1" style="--qs:28% 39%;--q1:30% 58%;--q2:70% 38%;--q3:42% 70%;--qm:12% 30%;--fm:50% 50%"><p class="folio">醫示　一／九</p><div class="body"><h2 class="q">層認錯，方子再正，也是壞病。</h2><p class="kan">勘｜<a href="/#誤下">誤下</a></p><p class="bridge">先要總圖的人，會在錯的層把對的方子用壞。</p></div><footer class="src"><p class="s1">《傷寒論·辨太陽病脈證》「太陽病，外證未解，不可下也，下之為逆。」</p><p class="s2"><span>口徑｜太陽病外證未解時用下</span><span>連｜<a href="/#誤下">誤下</a></span></p><details class="note"><summary>說明層</summary><p>無相｜無比｜死於句已盡，圖若在就是壁紙<br>as-of｜篇名（古書無日）</p></details></footer></section>
+<section class="screen k-lord" id="p2" data-beat="3" style="--qs:31% 36%;--q1:40% 46%;--q2:62% 62%;--q3:24% 66%;--qm:72% 8%;--fm:20% 70%;--tilt:-2.4deg"><p class="folio">醫示　二／九</p><div class="body"><h2 class="q stop">今夜會死人，本先放下。</h2><div class="lord"><div class="main fig"><p class="lead">甚者<b class="dan seal">獨行</b></p><p class="t">今夜的時間窗，全給標。</p></div><div class="sub"><p class="lead2">間者並行</p><p class="t">標在出血，本在為什麼會出。</p></div></div><p class="bridge">標還在出血，先改制度的人今晚出不了門。</p></div><footer class="src"><p class="s1">《素問·標本病傳論》「間者並行，甚者獨行。」</p><p class="s2"><span>口徑｜甚者獨行、間者並行；沒有人數</span><span>連｜<a href="/#標本緩急">標本緩急</a>　<a href="/#誤下">誤下</a></span></p><details class="note"><summary>說明層</summary><p>主從｜65:35｜未死，因為等寬會把本說成今晚同等緊急<br>as-of｜篇名（古書無日）<br>本庫〈標本緩急〉卡</p></details></footer></section>
+<section class="screen k-table" id="p3" data-beat="3" style="--qs:25% 36%;--q1:26% 62%;--q2:52% 36%;--q3:74% 60%;--qm:40% 84%;--fm:88% 20%;--tilt:-1.2deg"><p class="folio">醫示　三／九</p><div class="body"><h2 class="q stop">六層同職。借隔壁的刀，就不是那層的刀。</h2><table class="tb six fig"><thead><tr><th>層</th><th>主策</th><th>借走會變成</th></tr></thead><tbody><tr><th>太陽</th><td>汗</td><td>桂枝當承氣用</td></tr><tr><th>陽明</th><td>下</td><td>表證用下</td></tr><tr><th>少陽</th><td>和</td><td><span class="dian">汗、吐、下都是<b class="dan seal">禁</b></span></td></tr><tr><th>太陰</th><td>溫</td><td>下之，結在胸下</td></tr><tr><th>少陰</th><td>回陽</td><td>再汗，陽沒了</td></tr><tr><th>厥陰</th><td>並</td><td>只看一把火</td></tr></tbody></table><p class="bridge">六把刀沒有大小，借去隔壁就不是那把。</p></div><footer class="src"><p class="s1">本庫〈六經〉卡。同高不是漏了數據。</p><p class="s2"><span>口徑｜本庫六經卡的主策，不是臨床劑量；單位是「層」</span><span>連｜<a href="/#六經">六經</a></span></p><details class="note"><summary>說明層</summary><p>表率｜同高是主張｜未死，因為同高本身就是那個差<br>as-of｜本庫卡（零點不適用）<br>本庫〈六經〉卡</p></details></footer></section>
+<section class="screen k-duel" id="p4" data-beat="3" style="--qs:32% 35%;--q1:46% 50%;--q2:76% 58%;--q3:28% 36%;--qm:94% 46%;--fm:6% 40%;--tilt:-1.6deg"><p class="folio">醫示　四／九</p><div class="body"><h2 class="q stop">有汗講和，無汗才拆門。</h2><div class="duel fig"><div class="door l"><p class="k">有汗</p><p class="f">桂枝</p><p class="t">解肌</p></div><div class="seam"><b class="dan seal v">汗之有無</b></div><div class="door r"><p class="k">無汗</p><p class="f">麻黃</p><p class="t">發散</p></div></div><p class="old">舊尺｜<s>發汗為重，解肌為輕</s>　這把尺拆掉：兩扇門分在汗之有無，不分輕重。</p><p class="bridge">門還在，就不要拆。</p></div><footer class="src"><p class="s1">舊尺出《醫方集解·桂枝湯》「仲景以發汗為重，解肌為輕。」引來對照，不是本頁的判。</p><p class="s2"><span>口徑｜汗之有無，沒有克數</span><span>連｜<a href="/#桂枝湯">桂枝湯</a>　<a href="/#麻黃湯">麻黃湯</a></span></p><details class="note"><summary>說明層</summary><p>對讀｜50:50｜未死，因為同重才看得出分別不在輕重<br>as-of｜篇名（古書無日）<br>本庫〈桂枝湯〉卡</p></details></footer></section>
+<section class="screen k-big" id="p5" data-beat="3" style="--qs:30% 35%;--q1:34% 40%;--q2:56% 66%;--q3:68% 38%;--qm:18% 94%;--fm:64% 88%;--tilt:2.2deg"><p class="folio">醫示　五／九</p><div class="body"><h2 class="q stop">一方一個君。君開三味，等於沒君。</h2><div class="bignum fig"><b class="num" aria-label="一">壹</b><span class="unit"><b class="dan seal">君</b><small>口徑｜一方一個主病</small><small>按：帳上寫大寫，是怕一被添兩筆成三。</small></span></div><p class="bridge">一個專案塞三個主帥，就沒有主帥。</p></div><footer class="src"><p class="s1">《素問·至真要大論》「主病之謂君」</p><p class="s2"><span>口徑｜一方一個主病；單位「君」，零點不適用</span><span>連｜<a href="/#君臣佐使">君臣佐使</a></span></p><details class="note"><summary>說明層</summary><p>大數｜無比｜未死，因為味數表若畫出來，權重就說反了<br>as-of｜篇名（古書無日）<br>序例另有一君二臣三佐五使，那是味數，不是權重。</p></details></footer></section>
+<section class="screen k-cheng" id="p6" data-beat="3" style="--qs:34% 36%;--q1:58% 56%;--q2:30% 42%;--q3:48% 68%;--qm:58% 18%;--fm:30% 12%;--tilt:-2.8deg"><p class="folio">醫示　六／九</p><div class="body"><h2 class="q stop">收到調胃，猛藥先離場。</h2><table class="tb cheng fig"><thead><tr><th class="u">藥／方</th><th><span class="rk">最緊</span>大承氣</th><th><span class="rk">次之</span>小承氣</th><th><span class="rk">又次之</span><b class="dan seal">調胃</b>承氣</th></tr></thead><tbody><tr><th>大黃</th><td>四兩</td><td>四兩</td><td>四兩</td></tr><tr><th>厚朴</th><td>半斤</td><td>二兩</td><td class="gone"><span class="dian">離場</span></td></tr><tr><th>枳實</th><td>五枚</td><td>三枚</td><td class="gone"><span class="dian">離場</span></td></tr><tr><th>芒消</th><td>三合</td><td class="gone"><span class="dian">離場</span></td><td>半升<i class="in">進場</i></td></tr><tr><th>甘草</th><td class="nil">—</td><td class="nil">—</td><td>二兩<i class="in">進場</i></td></tr></tbody></table><p class="nobi">芒消三合與半升，本頁不比。</p><p class="bridge">從最緊收到能停的那一格，離開的是猛，不是病。</p></div><footer class="src"><p class="s1">《醫方集解》「大承氣最緊，小承氣次之，調胃又次之，大柴胡又次之。」；分量：《傷寒論校注》卷第五辨陽明病、卷第二辨太陽病上，各方首出正條</p><p class="s2"><span>口徑｜汪昂的緊急次序；分量照首出正條原字，不取重出異文</span><span>連｜<a href="/#承氣湯">承氣湯</a>　<a href="/#大柴胡湯">大柴胡湯</a></span></p><details class="note"><summary>說明層</summary><p>序加原字｜無比，單位各異｜死於把序畫成克，已禁<br>as-of｜篇名（古書無日）<br>每格照原書的字：兩、斤、枚、合、升。不換算，不共軸，不畫長短。按：大黃四兩三方不動；到調胃先走的是厚朴、枳實，接手的是甘草。<br>大柴胡｜序在調胃之後，又次之；這頁停在調胃。<br>汪昂序：本庫〈大柴胡湯〉卡已錄</p></details></footer></section>
+<section class="screen k-axis" id="p7" data-beat="3" style="--qs:28% 27%;--q1:38% 64%;--q2:26% 42%;--q3:70% 50%;--qm:4% 62%;--fm:76% 66%"><p class="folio">醫示　七／九</p><div class="body"><h2 class="q stop">拿沉的當升的用，氣會逆。</h2><div class="axis fig"><p class="pole">升浮</p><p class="on">甘　辛</p><p class="off dian">寒<small>無浮</small></p><p class="mid">按：對勢才是好</p><p class="off dian">熱<small>無沉</small></p><p class="on">酸　鹹</p><p class="pole">沉降</p></div><p class="axnote">單位｜方向。軸中是分界，不是零。沒有長短。</p><p class="bridge">該收的時候還在升，氣會逆。</p></div><footer class="src"><p class="s1">《本草綱目·序例》「酸鹹無升，甘辛無降，寒無浮，熱無沉，其性然也。」；「對勢才是好」是本庫的按，不是經文</p><p class="s2"><span>口徑｜性，不是某一味的善惡</span><span>連｜<a href="/#升降浮沉">升降浮沉</a></span></p><details class="note"><summary>說明層</summary><p>方向｜無長度｜未死，因為長度會把性說成量<br>as-of｜篇名（古書無日）<br>按語出處：本庫〈升降浮沉〉卡</p></details></footer></section>
+<section class="screen k-table" id="p8" data-beat="3" style="--qs:26% 43%;--q1:28% 46%;--q2:64% 64%;--q3:40% 32%;--qm:82% 86%;--fm:44% 96%;--tilt:1.4deg"><p class="folio">醫示　八／九</p><div class="body"><h2 class="q stop">該宣的去補，壅上加壅。</h2><table class="tb ten fig"><thead><tr><th>劑</th><th>動作</th></tr></thead><tbody><tr><th><b class="dan seal">宣</b></th><td>打開壅</td></tr><tr><th>通</th><td>走滯</td></tr><tr><th>補</th><td>填虛<span class="dian x">放到該宣處＝逆</span></td></tr><tr><th>洩</th><td>去閉</td></tr><tr class="rest"><th>輕　重　澀　滑　燥　濕</th><td><span class="dian">本卡未釋</span></td></tr></tbody></table><p class="bridge">跳過動作直接點人，壅上加壅。</p></div><footer class="src"><p class="s1">《本草綱目·序例》引徐之才「藥有宣、通、補、洩、輕、重、澀、滑、燥、濕十種，是藥之大體。」</p><p class="s2"><span>口徑｜藥之大體，不是窮盡；單位「動作」，沒有加總</span><span>連｜<a href="/#十劑">十劑</a></span></p><details class="note"><summary>說明層</summary><p>表率｜無加總｜死於畫成十等分，已禁<br>as-of｜篇名（古書無日）<br>本庫〈十劑〉卡</p></details></footer></section>
+<section class="screen k-solo k-sink" id="p9" data-beat="3" data-static="1" style="--qs:38% 34%;--q1:52% 42%;--q2:32% 64%;--q3:76% 40%;--qm:28% 4%;--fm:92% 4%"><p class="folio">醫示　九／九</p><div class="body"><div class="lead9"><p class="kan">勘｜<a href="/#中病即止">不盡劑</a></p><p class="cite">《傷寒論·桂枝湯方後》「若一服汗出病差，停後服，不必盡劑。」</p></div><h2 class="q">藥已中，停。再服就是毒。</h2><p class="bridge">中了還灌，是把剩下的當成不用完就浪費。</p></div><footer class="src"><p class="s1">《傷寒論校注》卷第二辨太陽病上，桂枝湯方後。</p><p class="s2"><span>口徑｜停後服，不必盡劑</span><span>連｜<a href="/#中病即止">中病即止</a></span></p><details class="note"><summary>說明層</summary><p>無相｜無比｜死於句已盡<br>as-of｜篇名（古書無日）<br>按：本庫卡引作麻黃湯方後「覆取微汗，中病即止，不盡劑」；宋本麻黃湯方後只作「覆取微似汗」，故改掛桂枝湯方後原句。</p></details></footer></section>
+<script>
+(()=>{
+ const S=[...document.querySelectorAll('section.screen')];
+ const mq=matchMedia('(prefers-reduced-motion: reduce)');
+ let cur=0,timers=[];
+ const played=new Set();
+ function stop(){timers.forEach(clearTimeout);timers=[];}
+ function play(s){
+  stop();
+  if(mq.matches||s.dataset.static){s.dataset.beat='3';return;}
+  s.dataset.beat='1';
+  timers.push(setTimeout(()=>{s.dataset.beat='2';},1100));
+  timers.push(setTimeout(()=>{s.dataset.beat='3';},2600));
+ }
+ function arm(){
+  if(mq.matches){stop();S.forEach(s=>s.dataset.beat='3');return;}
+  S.forEach((s,i)=>{if(!played.has(i)&&!s.dataset.static)s.dataset.beat='1';});
+ }
+ arm();
+ mq.addEventListener('change',arm);
+ const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+   if(!e.isIntersecting)return;
+   const i=S.indexOf(e.target);cur=i;
+   if(!played.has(i)){played.add(i);play(e.target);}
+  });
+ },{threshold:.55});
+ S.forEach(s=>io.observe(s));
+ function go(d){
+  const i=Math.max(0,Math.min(S.length-1,cur+d));
+  if(i===cur)return;cur=i;
+  S[i].scrollIntoView({behavior:mq.matches?'auto':'smooth',block:'start'});
+ }
+ addEventListener('keydown',e=>{
+  if(e.altKey||e.ctrlKey||e.metaKey)return;
+  const k=e.key;
+  if(k==='ArrowRight'||k==='j'){e.preventDefault();go(1);}
+  else if(k==='ArrowLeft'||k==='k'){e.preventDefault();go(-1);}
+  else if(k==='Enter'){e.preventDefault();played.add(cur);play(S[cur]);}
+ });
+ window.__yiShi={play:i=>play(S[i]),cur:()=>cur};
+})();
+</script>
+</body>
+</html>

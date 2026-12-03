@@ -1,0 +1,45 @@
+﻿局,帳,項,值,as-of,來源鍵,發布者,網址
+11,Nvidia對Arm,宣布收購 Arm,交易值 400 億美元,2020-09-13,nv-2020,NVIDIA,https://nvidianews.nvidia.com/news/nvidia-to-acquire-arm-for-40-billion-creating-worlds-premier-computing-company-for-the-age-of-ai
+11,Nvidia對Arm,收購方對外承諾,Arm 續行開放授權並維持全球客戶中立,2020-09-13,nv-2020,NVIDIA,https://nvidianews.nvidia.com/news/nvidia-to-acquire-arm-for-40-billion-creating-worlds-premier-computing-company-for-the-age-of-ai
+11,Nvidia對Arm,Google、Microsoft、Qualcomm 向反壟斷機關表示異議,Bloomberg 報導，Fortune 轉載，消息來源匿名,2021-02-12,fortune,Fortune（轉載 Bloomberg）,https://fortune.com/2021/02/12/google-microsoft-qualcomm-protest-nvidia-arm-acquisition/
+11,Nvidia對Arm,FTC 起訴阻擋,稱 Arm 為半導體業的「Switzerland」，被授權者常把競爭敏感資訊交給 Arm,2021-12-02,ftc,Federal Trade Commission,https://www.ftc.gov/news-events/news/press-releases/2021/12/ftc-sues-block-40-billion-semiconductor-chip-merger
+11,Nvidia對Arm,FTC 的理由,合併後 Nvidia 有能力與誘因利用這項技術削弱對手,2021-12-02,ftc,Federal Trade Commission,https://www.ftc.gov/news-events/news/press-releases/2021/12/ftc-sues-block-40-billion-semiconductor-chip-merger
+11,Nvidia對Arm,雙方合意終止收購,終止股份購買協議,2022-02-08,nv-8k,NVIDIA（SEC）,https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm
+11,Nvidia對Arm,Nvidia 認列費用,13.6 億美元，含簽約時預付的 12.5 億美元,2022-02-08（8-K 載明於 2023 財年第一季認列）,nv-8k,NVIDIA（SEC）,https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm
+11,Nvidia對Arm,Arm 被授權者家數,缺,—,—,,
+11,PyTorch基金會,Meta 宣布 PyTorch 移入 Linux Foundation 之下新設的獨立基金會,PyTorch Foundation 成立,2022-09-12,meta-blog,Meta AI,https://ai.meta.com/blog/pytorch-foundation/
+11,PyTorch基金會,理事會創始成員,AMD、AWS、Google Cloud、Meta、Microsoft Azure、Nvidia,2022-09-12,meta-blog,Meta AI,https://ai.meta.com/blog/pytorch-foundation/
+11,PyTorch基金會,基金會四原則之一,維持中立品牌（maintaining neutral branding）,2022-09-12,meta-blog,Meta AI,https://ai.meta.com/blog/pytorch-foundation/
+11,PyTorch基金會,技術方向由誰定,發布、功能與技術方向仍由維護者驅動,2022-09-12,meta-blog,Meta AI,https://ai.meta.com/blog/pytorch-foundation/
+11,PyTorch基金會,PyTorch 貢獻者,"逾 2,400 人",2022-09-12,lf,Linux Foundation,https://www.linuxfoundation.org/press/press-release/meta-transitions-pytorch-to-the-linux-foundation
+11,PyTorch基金會,採用組織數,"缺（原稿作「18,0000」，疑誤植，不取）",—,—,,
+11,PyTorch基金會,GitHub 上以 PyTorch 為基底的專案,逾 15 萬個（祖克柏語）,2022-09-12,lf,Linux Foundation,https://www.linuxfoundation.org/press/press-release/meta-transitions-pytorch-to-the-linux-foundation
+14,Google對OpenAI,Alphabet 2022 全年營收,"約 2,830 億美元",2022-12-31,alphabet-q4,Alphabet（SEC）,https://www.sec.gov/Archives/edgar/data/1652044/000165204423000013/googexhibit991q42022.htm
+14,Google對OpenAI,Alphabet 員工數,"190,234 人",2022-12-31,alphabet-q4,Alphabet（SEC）,https://www.sec.gov/Archives/edgar/data/1652044/000165204423000013/googexhibit991q42022.htm
+14,Google對OpenAI,OpenAI 同期員工數,缺,—,—,,
+14,Google對OpenAI,Google 發表對話模型 LaMDA,Google I/O 主題演講,2021-05-18,wiki-lamda,Wikipedia,https://en.wikipedia.org/wiki/LaMDA
+14,Google對OpenAI,ChatGPT 對外開放,公開上線,2022-11-30,ubs,Reuters（Yahoo 轉載）,https://finance.yahoo.com/news/1-chatgpt-sets-record-fastest-051929384.html
+14,Google對OpenAI,Google 高層在全員會議回答員工,貿然推出類似工具有名譽風險,2022-12-13,cnbc,CNBC,https://www.cnbc.com/2022/12/13/google-execs-warn-of-reputational-risk-with-chatgbt-like-tool.html
+14,Google對OpenAI,Google 管理層的反應,紐約時報稱拉了 code red，9to5Google 同日轉述,2022-12-21,9to5,9to5Google（轉述紐約時報）,https://9to5google.com/2022/12/21/google-code-red-chatgpt/
+14,Google對OpenAI,ChatGPT 月活,"UBS 估首月 5,700 萬、2023 年 1 月破 1 億",2023-02-01,ubs,Reuters（Yahoo 轉載）,https://finance.yahoo.com/news/1-chatgpt-sets-record-fastest-051929384.html
+14,Google對OpenAI,Google 發表 Bard,官方部落格宣布,2023-02-06,google-blog,Google,https://blog.google/intl/en-africa/products/explore-get-answers/an-important-next-step-on-our-ai-journey/
+14,Google對OpenAI,Bard 宣傳示範答錯之後的 Alphabet 股價,"單日跌 9%，市值少約 1,000 億美元",2023-02-08,npr,NPR,https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares
+14,Google對OpenAI,Bard 開放美、英候補,ChatGPT 上線後第 111 天,2023-03-21,wiki-bard,Wikipedia,https://en.wikipedia.org/wiki/Gemini_(chatbot)
+14,Google對OpenAI,Brain 與 DeepMind 併為 Google DeepMind,兩個研究單位合一,2023-04,britannica,Britannica,https://www.britannica.com/technology/Google-Gemini
+14,Blockbuster對Netflix,Blockbuster 線上訂戶（Total Access：線上租、門市換）,一年內由 140 萬增到 360 萬,2007 年第二季末,bb-q2,Blockbuster（SEC）,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507162363/dex991.htm
+14,Blockbuster對Netflix,Netflix 訂戶,首次季減，少約 5.5 萬，剩 674 萬,2007 年第二季,nbc-2007,NBC News,https://www.nbcnews.com/id/wbna19981152
+14,Blockbuster對Netflix,董事會與執行長 Antioco 為 2006 年獎金相持，Antioco 去職,10-Q 附註載明,2007-07-01,bb-10q,Blockbuster（SEC）,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507178596/d10q.htm
+14,Blockbuster對Netflix,新任執行長 Keyes 對 Total Access 的說法,訂戶增了，成本壓到獲利,2007-07-26,bb-q2,Blockbuster（SEC）,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507162363/dex991.htm
+14,Blockbuster對Netflix,免費門市換片的成本,"單季吃掉約 2,900 萬美元租賃毛利",2007 年第三季,bb-q3,Blockbuster（SEC）,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507231884/dex991.htm
+14,Blockbuster對Netflix,對 Total Access 的處置,調價、減廣告、門市少推，不賺錢的訂戶大幅減少,2007 年第三季,bb-q3,Blockbuster（SEC）,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507231884/dex991.htm
+14,Blockbuster對Netflix,Blockbuster 聲請破產,進入破產程序,2010-09,fastco,Fast Company,https://www.fastcompany.com/1690654/blockbuster-bankruptcy-decade-decline
+15,頓巴斯砲兵對峙2022,俄方砲兵優勢（頓巴斯）,約 12 比 1,2022 年 5–6 月,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
+15,頓巴斯砲兵對峙2022,俄方日均射彈,約 2 萬發，峰值逾 3.2 萬發,2022 年頓巴斯攻勢期間,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
+15,頓巴斯砲兵對峙2022,烏方日均射彈,"很少超過 6,000 發",同期,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
+15,頓巴斯砲兵對峙2022,美方援烏 HIMARS,首批 4 套，射程 40 英里以上,2022-06-01,dod-himars,DoD News（globalsecurity.org 轉載）,https://www.globalsecurity.org/wmd/library/news/ukraine/2022/06/ukraine-220601-dodnews01.htm
+15,頓巴斯砲兵對峙2022,烏軍開始固定使用 HIMARS 打擊,6 月 25 日起,2022-07-17,isw-hromadske,hromadske（轉述 ISW、BBC 俄語台、烏軍總參）,https://hromadske.ua/en/posts/himars-strikes-on-russian-ammo-dumps-likely-impairing-invaders-ability-to-conduct-artillery-fire-isw
+15,頓巴斯砲兵對峙2022,彈藥庫被毀數,6 月 24 日至 7 月 8 日 14 處（BBC 俄語台說法，hromadske 轉述）,2022-07-17,isw-hromadske,hromadske（轉述 ISW、BBC 俄語台、烏軍總參）,https://hromadske.ua/en/posts/himars-strikes-on-russian-ammo-dumps-likely-impairing-invaders-ability-to-conduct-artillery-fire-isw
+15,頓巴斯砲兵對峙2022,俄軍彈藥庫後撤,不近於前線 100 公里（烏軍總參說法，hromadske 轉述）,2022-07-14,isw-hromadske,hromadske（轉述 ISW、BBC 俄語台、烏軍總參）,https://hromadske.ua/en/posts/himars-strikes-on-russian-ammo-dumps-likely-impairing-invaders-ability-to-conduct-artillery-fire-isw
+15,頓巴斯砲兵對峙2022,後撤代價,距前線約 90 公里的庫，一輛卡車一日只能跑一趟來回（記者推算）,2022-07-22,kyivind,Kyiv Independent（Illia Ponomarenko）,https://kyivindependent.com/why-is-russia-so-vulnerable-to-himars-in-ukraine/
+15,頓巴斯砲兵對峙2022,RUSI 對轉折的判斷,HIMARS 與 M270 進場可視為俄軍頓巴斯攻勢結束之點,2022-11-30,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
+15,頓巴斯砲兵對峙2022,俄方彈藥庫總數與總存量,缺,—,—,,

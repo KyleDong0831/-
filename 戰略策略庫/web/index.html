@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>戰略策略庫 · 門下直房</title>
+  <link rel="stylesheet" href="/style.css?v=20260922b" />
+  <link rel="stylesheet" href="/fang.css?v=20260922b" />
+</head>
+<body>
+  <div class="pillar left"></div>
+  <div class="pillar right"></div>
+
+  <header class="top">
+    <button class="brand" id="btn-home" type="button" title="回總綱">
+      <span class="seal">門下</span>
+      <div>
+        <div class="kicker">中書出令 · 門下封駁</div>
+        <h1>戰略策略庫</h1>
+      </div>
+    </button>
+    <span class="xie" id="xie" title="政事堂三省：哪省在值亮哪顆">
+      <a class="xie-s" data-port="8765" href="http://127.0.0.1:8765/">中書</a>
+      <a class="xie-s" data-port="8766" href="http://127.0.0.1:8766/">門下</a>
+      <a class="xie-s" data-port="8767" href="http://127.0.0.1:8767/">翰林</a>
+    </span>
+    <label class="search" id="search-slit" title="檢字盤 (/)">
+      <span>檢</span>
+      <input id="q" type="search" placeholder="冊名、貼黃、人名" autocomplete="off" />
+      <span class="search-hint">/</span>
+    </label>
+    <div class="census" id="census">點庫中…</div>
+    <nav class="modes">
+      <button id="btn-prev" type="button">上一張</button>
+      <button id="btn-next" type="button">下一張</button>
+      <button id="btn-rand" type="button" title="抽一張">抽</button>
+      <button type="button" title="上牒請裁" onclick="location='/caiju.html'">裁局</button>
+    </nav>
+  </header>
+
+  <div class="tray">
+    <nav class="trail" id="trail"></nav>
+    <div class="acts">
+      <details class="dd" id="dd-copy">
+        <summary>抄</summary>
+        <div class="dd-menu">
+          <button id="btn-copy-tie" type="button">貼黃<kbd>c</kbd></button>
+          <button id="btn-copy-zheng" type="button">書證<kbd>e</kbd></button>
+          <button id="btn-copy-cheng" type="button">呈件<kbd>C</kbd></button>
+          <button id="btn-copy-pi" type="button">我的批<kbd>u</kbd></button>
+        </div>
+      </details>
+      <button id="btn-dai" type="button" title="收入呈袋／看袋 (r 收，R 看袋)">袋</button>
+      <button id="btn-pin" type="button" title="釘上案頭／拔釘 (b)">釘</button>
+      <button id="btn-graph" type="button" title="這一圈 (g)">圖</button>
+      <button id="btn-help" type="button" title="鍵盤 (?)">?</button>
+    </div>
+  </div>
+
+  <aside class="rail">
+    <div class="rail-head">架閣</div>
+    <div id="shimu" class="shimu"></div>
+    <div id="shelf" class="shelf"></div>
+    <div id="hans" class="hans"></div>
+    <div class="rail-head"><span id="list-mode">近收</span> <span id="count"></span><button id="list-juan" class="rail-mini" type="button" title="這一列攤成一卷">展</button></div>
+    <div id="list" class="list"></div>
+  </aside>
+
+  <main class="scroll">
+    <article class="reader" id="reader">
+      <div class="paper">
+        <div class="mei" id="mei">
+          <div class="meta-row" id="crumb"></div>
+          <span class="mei-sec" id="mei-sec"></span>
+          <div class="mei-nav">
+            <button type="button" id="mei-prev" title="上一張 k">‹</button>
+            <button type="button" id="mei-next" title="下一張 j">›</button>
+          </div>
+        </div>
+        <div class="tiehuang" id="tiehuang"></div>
+        <h2 id="title"></h2>
+        <div class="kou" id="kou" aria-hidden="true"></div>
+        <div id="body" class="md"><p class="empty">點庫中，庫在點冊。</p></div>
+        <div class="jiedu" id="jiedu" hidden></div>
+        <div class="ribbon" id="ribbon" aria-hidden="true"><i></i></div>
+      </div>
+    </article>
+
+    <section id="juan" class="juan" hidden></section>
+  </main>
+
+  <aside class="pile" id="pile">
+    <section class="chain">
+      <div class="chain-head">
+        <span>待往</span>
+        <small>這牘看完，從堆裡抽下一牘</small>
+      </div>
+      <div id="nexts" class="cards"></div>
+    </section>
+    <section class="chain dim">
+      <div class="chain-head"><span>來歷</span></div>
+      <div id="backs" class="cards mini-cards"></div>
+    </section>
+  </aside>
+
+  <footer class="lip">
+    <span class="lip-lab">案頭</span>
+    <div id="pins" class="pins"></div>
+    <span class="lip-right">
+      <button id="lip-dai" type="button" title="呈袋 (R)">袋·0</button>
+      <span id="lip-pi" title="本房批過的冊">批·0</span>
+      <span id="lip-geng" title="這一坐翻過幾牘">坐衙</span>
+    </span>
+  </footer>
+
+  <aside class="graph-pane" id="graph-pane">
+    <div class="rail-head">這一圈</div>
+    <div class="graph-hint" id="graph-meta"></div>
+    <div id="graph-svg"></div>
+    <div id="graph-list" class="graph-list"></div>
+  </aside>
+
+  <div id="toast" class="toast" hidden></div>
+  <div id="jian" hidden>
+    <div class="jian-box">
+      <label class="jian-q"><span>檢</span><input id="jian-in" type="search" placeholder="冊名、貼黃、人名。↑↓ 選，Enter 開" autocomplete="off" /></label>
+      <div id="jian-list"></div>
+      <div class="jian-foot">淨案 z · 展卷 v · 抽一張 · Esc 收</div>
+    </div>
+  </div>
+  <div id="peek" hidden></div>
+  <div id="selbar" hidden>
+    <button type="button" data-sel="pi">批</button>
+    <button type="button" data-sel="copy">抄</button>
+  </div>
+  <button id="btn-jing-exit" type="button" title="回桌 (z)">回桌</button>
+  <dialog id="help" class="help">
+    <h3>門下直房</h3>
+    <p>先看黃籤能不能帶走，再核書證。黃籤點了就抄。正文連結點了原地攤注，停一拍會先晃出那冊的籤。捲下去架與堆收成書口，hover 再抽出來。紙尾「接牘」寫著下一牘是誰、為什麼是它——滾過界一撥就接過去。關窗再開，坐回原位。</p>
+    <ul>
+      <li><kbd>/</kbd> 檢字盤　<kbd>z</kbd> 淨案（只留紙）</li>
+      <li><kbd>空格</kbd> 翻頁　<kbd>Shift</kbd>+<kbd>空格</kbd> 回翻　<kbd>Home</kbd>/<kbd>End</kbd> 頂底</li>
+      <li><kbd>j</kbd> / → 下一張　<kbd>k</kbd> / ← 上一張　到底再滾＝接牘</li>
+      <li><kbd>[</kbd> <kbd>]</kbd> 或 <kbd>h</kbd> <kbd>l</kbd> 同函上下冊　<kbd>,</kbd> <kbd>.</kbd> 抽函</li>
+      <li><kbd>c</kbd> 抄貼黃　<kbd>e</kbd> 抄書證　<kbd>C</kbd> 呈件</li>
+      <li>連結點了攤夾注（注→疏），<kbd>Ctrl</kbd>＋點才跳走</li>
+      <li><kbd>x</kbd> 整篇展串　<kbd>f</kbd> 副牘對讀</li>
+      <li><kbd>p</kbd> 硃批（或點段右緣；劃了字也會出批／抄）</li>
+      <li><kbd>r</kbd> 收呈袋　<kbd>R</kbd> 看袋　<kbd>u</kbd> 抄我的批</li>
+      <li><kbd>E</kbd> 交班　<kbd>g</kbd> 這一圈　<kbd>v</kbd> 展卷　<kbd>b</kbd> 釘</li>
+      <li><kbd>?</kbd> 這張紙</li>
+    </ul>
+    <button id="btn-help-close" type="button">收</button>
+  </dialog>
+
+  <script src="/pan.js?v=20260922"></script>
+  <script src="/wupan.js?v=20260922"></script>
+  <script src="/shupan.js?v=20260922"></script>
+  <script src="/juan.js?v=1"></script>
+  <script src="/app.js?v=20260922"></script>
+  <script src="/fang.js?v=20260922"></script>
+</body>
+</html>
