@@ -30,6 +30,7 @@ from pathlib import Path
 總結三行 = ["一句結論", "一個公式", "一個模型"]
 欄位 = ["卷", "卷名", "局", "局號", "名", "問", "判", "環段", "稿"]
 環序 = ["局", "諫", "御", "法", "調", "糧", "地", "兵", "勢"]   # 順時針，從正上方起
+過頭字 = ["唯一", "從未", "一致", "所有", "只有", "任何"]   # 庫規第六節點名的；引號外出現記警，不記紅
 命題 = "勢起於兵。兵行於地。地賴糧草。糧成於調度。調受於法。法運於御。御正於諫。諫明於局。局變成勢。勢久成引。引大為文明。"
 命題句 = [s + "。" for s in 命題.split("。") if s]
 卷名表 = ["勢", "兵", "地", "糧", "調", "法", "御", "諫", "局", "引", "文明"]
@@ -390,6 +391,73 @@ def 驗局(局):
                 break
         b["svg壞"] = bool(re.search(r"<script|\bon\w+\s*=", svg, re.I))
     記(11, "沙盤 SVG", not msg, "；".join(dict.fromkeys(msg)) or "無寫死的色，class 全在表內")
+
+    # 12 斷點相鄰（庫規第三節落環：斷在「哪兩節之間」）
+    msg = []
+    for b in 戰塊:
+        dp = b["戰"]["斷點"]
+        if len(dp) == 2 and all(x in 環序 for x in dp):
+            i0 = 環序.index(dp[0])
+            if 環序[(i0 + 1) % len(環序)] != dp[1]:
+                msg.append(f"「{b['戰']['題']}」斷點「{dp[0]}→{dp[1]}」在環上不相鄰")
+    記(12, "斷點相鄰", not msg, "；".join(msg) or "斷點都是環上相鄰兩節")
+
+    # 13 對帳（庫規第三節：公式每一項在第六節對位表填得出）
+    msg = []
+    表文 = chr(10).join(chr(10).join(x["行"]) for x in 六)
+    for b in 模:
+        for r in 列(b):
+            if r[0] != "公式" or len(r) < 2:
+                continue
+            右 = re.split(r"[＝=]", r[1])[1:]
+            項們 = []
+            for seg in 右:
+                for t in re.split(r"[×÷＋+−\-–〔〕（）()\[\]；;，,：:\s]+", seg):
+                    t = t.strip()
+                    if not t or re.fullmatch(r"[\d.]+|min|max", t):
+                        continue
+                    if t not in 項們:
+                        項們.append(t)
+            # 「甲；乙 ＝ …」這種第二式的左項不算右項，但它若出現在第一式右邊已收
+            for t in 項們:
+                if t not in 表文:
+                    msg.append(f"公式項「{t}」不在第六節對位表")
+    記(13, "公式對帳", bool(模) and not msg, "；".join(msg) or "公式每一項在對位表都有一格")
+
+    # 14 反局有據（庫規第三節：至少一條有書證或來源）
+    反 = []
+    進 = False
+    for x in 七:
+        if x["型"] == "h3":
+            進 = (x["文"] == "反局")
+            continue
+        if 進:
+            反.append(x)
+    有據 = any(x["型"] == "引" for x in 反)
+    if not 有據:
+        文 = "".join(("".join(x["行"]) if "行" in x else x.get("文", "")) for x in 反)
+        有據 = bool(re.search(r"「[^」]{4,}」", 文))
+    記(14, "反局有據", 有據, "反局至少一條帶引文" if 有據 else "反局沒有一條帶書證或逐字短引")
+
+    # 15 過頭字與刪節號黏引（庫規第四、六節）
+    msg = []
+    警 = {}
+    for x in 局["項"]:
+        if x["型"] in ("段", "ul", "ol", "表"):
+            文 = "".join(x["行"]) if "行" in x else x["文"]
+        elif x["型"] == "塊" and x["名"] in ("人物", "模型", "總結"):
+            文 = "".join(x["行"])
+        else:
+            continue
+        for m in re.findall(r"「[^」]*……[^」]*」", 文):
+            msg.append(f"短引用刪節號黏接：{m[:24]}")
+        外 = re.sub(r"「[^」]*」", "", 文)
+        for w in 過頭字:
+            k = 外.count(w)
+            if k:
+                警[w] = 警.get(w, 0) + k
+    警語 = "、".join(f"{w} {k}" for w, k in 警.items())
+    記(15, "過頭字・黏引", not msg, "；".join(dict.fromkeys(msg)) or ("無刪節號黏引" + (f"；警（引號外）：{警語}" if 警語 else "")))
 
     for e in 局["錯"]:
         記(0, "解析", False, e)
