@@ -185,8 +185,8 @@ function loadScript(src, ms = 2500) {
 async function bootMermaid() {
   const urls = [
     "/mermaid.min.js",
-    "https://cdn.jsdelivr.net/npm//dist/mermaid.min.js",
-    "https://unpkg.com//dist/mermaid.min.js",
+    "https://cdn.jsdelivr.net/npm/mermaid@10.9.3/dist/mermaid.min.js",
+    "https://unpkg.com/mermaid@10.9.3/dist/mermaid.min.js",
   ];
   for (const u of urls) {
     try {

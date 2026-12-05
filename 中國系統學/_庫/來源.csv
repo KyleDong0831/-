@@ -5,10 +5,20 @@
 11,nv-8k,NVIDIA（SEC）,Form 8-K,2022-02-08,https://www.sec.gov/Archives/edgar/data/1045810/000104581022000005/nvda-20220208.htm
 11,meta-blog,Meta AI,Announcing the PyTorch Foundation,2022-09-12,https://ai.meta.com/blog/pytorch-foundation/
 11,lf,Linux Foundation,Meta Transitions PyTorch to the Linux Foundation,2022-09-12,https://www.linuxfoundation.org/press/press-release/meta-transitions-pytorch-to-the-linux-foundation
+12,ec-dma,European Commission,Digital Markets Act: Commission designates six gatekeepers,2023-09-06,https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_4328/IP_23_4328_EN.pdf
+12,oj-apple,Official Journal of the European Union,Summary of Commission Decision of 5 September 2023 designating Apple as a gatekeeper,2023-10-27,https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:C_202300548
+12,apple-eu,Apple,"Apple announces changes to iOS, Safari, and the App Store in the European Union",2024-01-25,https://www.apple.com/newsroom/2024/01/apple-announces-changes-to-ios-safari-and-the-app-store-in-the-european-union/
+12,ec-fine,European Commission,Commission finds Apple and Meta in breach of the Digital Markets Act,2025-04-23,https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_25_1085/IP_25_1085_EN.pdf
+13,eva-2021,EVA,There has been a sharp increase in support for NATO membership,2021-10-26,https://www.eva.fi/en/blog/2021/10/26/there-has-been-a-sharp-increase-in-support-for-nato-membership/
+13,eva-2022,EVA,Russia’s invasion of Ukraine shifted the opinion of a majority of Finns in favour of NATO membership,2022-03-22,https://www.eva.fi/en/blog/2022/03/22/russias-invasion-of-ukraine-shifted-the-opinion-of-a-majority-of-finns-in-favour-of-nato-membership/
+13,ap-2022,Associated Press（KSAT 轉載）,"Finland, Sweden brush off Moscow's warning on joining NATO",2022-02-26,https://www.ksat.com/news/world/2022/02/26/finland-sweden-brush-off-moscows-warning-on-joining-nato/
+13,nato-fin-2023,NATO,Finland joins NATO as 31st Ally,2023-04-04,https://www.nato.int/cps/en/natohq/news_213448.htm
+13,nato-swe,NATO,Relations with Sweden,2024-03-28,https://www.nato.int/cps/en/natohq/topics_52535.htm
 14,alphabet-q4,Alphabet（SEC）,Alphabet Announces Fourth Quarter and Fiscal Year 2022 Results,2023-02-02,https://www.sec.gov/Archives/edgar/data/1652044/000165204423000013/googexhibit991q42022.htm
 14,wiki-lamda,Wikipedia,LaMDA,查閱 2026-12-02,https://en.wikipedia.org/wiki/LaMDA
+14,openai-blog,OpenAI,Introducing ChatGPT,2022-11-30,https://openai.com/blog/chatgpt
 14,ubs,Reuters（Yahoo 轉載）,ChatGPT sets record for fastest-growing user base - analyst note,2023-02-01,https://finance.yahoo.com/news/1-chatgpt-sets-record-fastest-051929384.html
-14,cnbc,CNBC,Google execs warn of 'reputational risk' with ChatGPT-like tool,2022-12-13,https://www.cnbc.com/2022/12/13/google-execs-warn-of-reputational-risk-with-chatgbt-like-tool.html
+14,cnbc,CNBC,Google execs warn of 'reputational risk' with ChatGPT-like tool,2022-12-13,https://www.cnbc.com/2022/12/13/google-execs-warn-of-reputational-risk-with-chatgpt-like-tool.html
 14,9to5,9to5Google（轉述紐約時報）,Google 'code red' over ChatGPT,2022-12-21,https://9to5google.com/2022/12/21/google-code-red-chatgpt/
 14,google-blog,Google,An important next step on our AI journey,2023-02-06,https://blog.google/intl/en-africa/products/explore-get-answers/an-important-next-step-on-our-ai-journey/
 14,npr,NPR,Google shares drop $100 billion after its new AI chatbot makes a mistake,2023-02-09,https://www.npr.org/2023/02/09/1155650909/google-chatbot--error-bard-shares
@@ -19,7 +29,118 @@
 14,bb-10q,Blockbuster（SEC）,Form 10-Q，2007 年第二季,2007-08,https://www.sec.gov/Archives/edgar/data/0001085734/000119312507178596/d10q.htm
 14,nbc-2007,NBC News,Netflix reeling but poised for comeback scene,2007-07,https://www.nbcnews.com/id/wbna19981152
 14,fastco,Fast Company,Blockbuster Bankruptcy: A Decade of Decline,2010-09,https://www.fastcompany.com/1690654/blockbuster-bankruptcy-decade-decline
-15,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,Preliminary Lessons in Conventional Warfighting from Russia's Invasion of Ukraine: February–July 2022，頁 42–43,2022-11-30,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
+15,rusi-2022,RUSI（Zabrodskyi、Watling、Danylyuk、Reynolds）,Preliminary Lessons in Conventional Warfighting from Russia's Invasion of Ukraine: February–July 2022，頁 39、42–43,2022-11-30,https://static.rusi.org/359-SR-Ukraine-Preliminary-Lessons-Feb-July-2022-web-final.pdf
 15,dod-himars,DoD News（globalsecurity.org 轉載）,Advanced Rocket Launcher System Heads to Ukraine,2022-06-01,https://www.globalsecurity.org/wmd/library/news/ukraine/2022/06/ukraine-220601-dodnews01.htm
 15,isw-hromadske,hromadske（轉述 ISW、BBC 俄語台、烏軍總參）,HIMARS strikes on Russian ammo dumps likely impairing invaders' ability to conduct artillery fire,2022-07-17,https://hromadske.ua/en/posts/himars-strikes-on-russian-ammo-dumps-likely-impairing-invaders-ability-to-conduct-artillery-fire-isw
 15,kyivind,Kyiv Independent（Illia Ponomarenko）,Why is Russia so vulnerable to HIMARS in Ukraine?,2022-07-22,https://kyivindependent.com/why-is-russia-so-vulnerable-to-himars-in-ukraine/
+16,fed-svb,Board of Governors of the Federal Reserve System,Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank,2023-04-28,https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf
+17,un660,聯合國安理會（Wikisource 錄文）,United Nations Security Council Resolution 660,1990-08-02,https://en.wikisource.org/wiki/United_Nations_Security_Council_Resolution_660
+17,un678,聯合國安理會（Wikisource 錄文）,United Nations Security Council Resolution 678,1990-11-29,https://en.wikisource.org/wiki/United_Nations_Security_Council_Resolution_678
+17,bush-0109,Public Papers of the Presidents（GovInfo）,Exchange With Reporters on the Persian Gulf Crisis,1991-01-09,https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg16-2.htm
+17,house-009,美國眾議院書記處,"Roll Call 9, H J RES 77",1991-01-12,https://clerk.house.gov/evs/1991/roll009.xml
+17,senate-002,Voteview（UCLA）,"102nd Congress, Senate Vote 2, S.J.Res.2",1991-01-12,https://voteview.com/rollcall/RS1020002
+17,bush-0116,Public Papers of the Presidents（GovInfo）,Address to the Nation Announcing Allied Military Action in the Persian Gulf,1991-01-16,https://www.govinfo.gov/content/pkg/PPP-1991-book1/html/PPP-1991-book1-doc-pg42-3.htm
+18,intel-idm,Intel,"Intel CEO Pat Gelsinger Announces 'IDM 2.0' Strategy for Manufacturing, Innovation and Product Leadership",2021-03-23,https://www.intc.com/news-events/press-releases/detail/1451/intel-ceo-pat-gelsinger-announces-idm-2.0-strategy
+18,intel-q4-24,Intel,Intel Reports Fourth-Quarter and Full-Year 2024 Financial Results,2025-01-30,https://www.intc.com/news-events/press-releases/detail/1726/intel-reports-fourth-quarter-and-full-year-2024-financial-results
+18,intel-ceo,Intel,Intel Announces Retirement of CEO Pat Gelsinger,2024-12-02,https://www.intc.com/news-events/press-releases/detail/1719/intel-announces-retirement-of-ceo-pat-gelsinger
+18,aj,Al Jazeera（轉述 Reuters）,Intel CEO Pat Gelsinger forced out in surprise move,2024-12-02,https://www.aljazeera.com/economy/2024/12/2/intel-ceo-pat-gelsinger-forced-out-in-surprise-move
+18,intel-8k,Intel（SEC）,Form 8-K，Item 5.02 任命 Lip-Bu Tan,2025-03-14,https://www.sec.gov/Archives/edgar/data/50863/000005086325000036/intc-20250310.htm
+18,intel-10q,Intel（SEC）,Form 10-Q，2025 年 6 月 28 日止季度,2025-07-24,https://www.sec.gov/Archives/edgar/data/50863/000005086325000109/intc-20250628.htm
+18,intel-q2-25,Intel,Intel Reports Second-Quarter 2025 Financial Results,2025-07-24,https://www.intc.com/news-events/press-releases/detail/1745
+19,wm-10k98,Walmart（SEC）,"Form 10-K，fiscal year ended January 31, 1998",1998-04,https://www.sec.gov/Archives/edgar/data/104169/000010416998000003/0000104169-98-000003.txt
+19,wm-10k99,Walmart（SEC）,"Form 10-K，fiscal year ended January 31, 1999",1999-04,https://www.sec.gov/Archives/edgar/data/104169/000010416999000002/0000104169-99-000002.txt
+19,wm-pr2006,Walmart（SEC 8-K 附件 99.1）,Wal-Mart Announces Sale of German Business,2006-07-28,https://www.sec.gov/Archives/edgar/data/104169/000116923206003240/d68850_ex99-1.htm
+19,bka-2002,Bundeskartellamt,Bundeskartellamt files appeal on points of law in the WalMart case (sales below cost price),2002-01-17,https://www.bundeskartellamt.de/SharedDocs/Meldung/EN/Pressemitteilungen/2002/17_01_2002_Walmart_eng.html
+19,wh-2006,WilmerHale（轉述杜塞道夫勞動上訴法院判決）,Ramifications of German Court of Appeals Judgment on an Employer's Code of Ethics,2006-01-30,https://www.wilmerhale.com/en/insights/publications/ramifications-of-german-court-of-appeals-judgment-on-an-employers-code-of-ethics-january-30-2006
+20,sigar22,SIGAR,Collapse of the Afghan National Defense and Security Forces: An Assessment of the Factors That Led to Its Demise（SIGAR 22-22-IP；頁碼照報告印刷頁）,2022-05,https://www.ecoi.net/en/file/local/2073824/SIGAR-22-22-IP.pdf
+20,un-doha,聯合國安理會文件 S/2020/184,Agreement for Bringing Peace to Afghanistan between the Islamic Emirate of Afghanistan which is not recognized by the United States as a state and is known as the Taliban and the United States of America,2020-02-29,https://digitallibrary.un.org/record/3856464/files/S_2020_184-EN.pdf
+20,wiki-kabul2001,Wikipedia,Fall of Kabul (2001),查閱 2026-12-04,https://en.wikipedia.org/wiki/Fall_of_Kabul_(2001)
+21,kp-ukmod,Kyiv Post（轉載英國國防部情報更新）,British Defence Intelligence Update Ukraine – 28 July 2022,2022-07-28,https://www.kyivpost.com/amp/post/2058
+21,ki-ukmod,Kyiv Independent（轉述英國國防部）,UK Intelligence: Ukrainian strikes cause further damage to the key Antonivskiy Bridge in occupied Kherson,2022-07-23,https://kyivindependent.com/uk-intelligence-ukrainian-strikes-cause-further-damage-to-the-key-antonivskiy-bridge-in-occupied-kherson
+21,aj-kherson,Al Jazeera,Russia orders troop withdrawal from Ukraine's Kherson city,2022-11-09,https://www.aljazeera.com/news/2022/11/9/russia-orders-withdrawal-from-ukraines-kherson-city
+21,gulf,Gulf News（Reuters）,Russia says it has completed Kherson withdrawal,2022-11-11,https://gulfnews.com/world/europe/russia-says-it-has-completed-kherson-withdrawal-1.91927301
+21,sabah,Daily Sabah（通訊社稿，轉述俄國防部）,"Russia withdrew 30,000 troops from Kherson, defense ministry says",2022-11-11,https://www.dailysabah.com/world/europe/russia-withdrew-30000-troops-from-kherson-defense-ministry-says
+22,nokia-q4-2010,Nokia（SEC Form 6-K）,Nokia Q4 2010 net sales and results,2011-01-27,https://www.sec.gov/Archives/edgar/data/924613/000110465911003366/a11-4727_16k.htm
+22,engadget-memo,Engadget,Nokia CEO Stephen Elop rallies troops in brutally honest 'burning platform' memo? (update: it's real!),2011-02-08,https://www.engadget.com/2011/02/08/nokia-ceo-stephen-elop-rallies-troops-in-brutally-honest-burnin/
+22,ms-2011,Microsoft,Nokia and Microsoft Announce Plans for a Broad Strategic Partnership to Build a New Global Mobile Ecosystem,2011-02-11,https://news.microsoft.com/2011/02/10/nokia-and-microsoft-announce-plans-for-a-broad-strategic-partnership-to-build-a-new-global-mobile-ecosystem/
+22,nokia-2011,PC Tech Magazine（轉載 Nokia 新聞稿）,"Nokia outlines new strategy, introduces new leadership, operational structure",2011-02-11,https://pctechmag.com/2011/02/nokia-outlines-new-strategy-introduces-new-leadership-operational-structure/
+22,tc-2012,TechCrunch（轉述 Nokia 2011 第四季財報）,"Nokia Sold ""Well Over"" 1 Million Lumia Phones To Date, Posts €1 Billion Q4 Loss",2012-01-26,https://techcrunch.com/2012/01/26/nokia-sold-well-over-1-million-lumia-phones-to-date-posts-e1-billion-q4-loss
+22,ms-2013,Microsoft,"Microsoft to acquire Nokia's devices & services business, license Nokia's patents and mapping services",2013-09-03,https://news.microsoft.com/2013/09/03/microsoft-to-acquire-nokias-devices-services-business-license-nokias-patents-and-mapping-services/
+22,irish,The Irish Times,Nokia ex-CEO to receive €19m in Microsoft deal,2013-09-20,https://www.irishtimes.com/business/technology/nokia-ex-ceo-to-receive-19m-in-microsoft-deal-1.1533693
+23,kp-2014,Kyiv Post（Lily Hyde；內引烏克蘭國防部當日說法）,"The last Ukrainian flag flying: Russian conquest divides soldiers in Crimea from colleagues, families, countries",2014-03-25,https://archive.kyivpost.com/article/content/war-against-ukraine/the-last-ukrainian-flag-flying-russian-conquest-divides-soldiers-in-crimea-from-colleagues-families-countries-340855.html
+23,cbc-2014,CBC News（美聯社稿；轉述俄國防部長紹伊古電視談話）,"Ukraine servicemen leave Crimea, 8,000 join Russia",2014-04-04,https://www.cbc.ca/news/world/ukraine-servicemen-leave-crimea-8-000-join-russia-1.2597940
+24,lwj-0916,FDD's Long War Journal（John Hardie）,Ukraine's Counteroffensives in Kharkiv and Kherson and the Road Ahead,2022-09-16,https://www.longwarjournal.org/archives/2022/09/ukraines-counteroffensives-in-kharkiv-and-kherson-and-the-road-ahead.php
+24,aj-0912,Al Jazeera（轉述 Reuters、俄國官媒 Rossiya-24）,Ukraine troops 'outnumbered Russia's 8 times' in counterattack,2022-09-12,https://www.aljazeera.com/news/2022/9/12/ukraine-troops-outnumbered-russias-8-times-in-counterattack
+24,mt-0909,The Moscow Times（AFP 稿）,Russia Reinforces Kharkiv in Bid to Counter Ukraine Push,2022-09-09,https://www.themoscowtimes.com/2022/09/09/russia-reinforces-kharkiv-in-bid-to-counter-ukraine-push-a78755
+26,snb-2011,Swiss National Bank（新聞稿）,Swiss National Bank sets minimum exchange rate at CHF 1.20 per euro,2011-09-06,https://www.snb.ch/en/publications/communication/press-releases/2011/pre_20110906
+26,snb-2015,Swiss National Bank（新聞稿）,Swiss National Bank discontinues minimum exchange rate and lowers interest rate to –0.75%,2015-01-15,https://www.snb.ch/en/publications/communication/press-releases/2015/pre_20150115
+26,snb-ar12,Swiss National Bank,Annual Report 2012（PDF 製檔日 2013-03-19，以此代發布日；查閱 2026-12-04）,2013-03-19,https://www.snb.ch/en/publications/communication/annual-report/annrep_2012_komplett
+26,snb-ar14,Swiss National Bank,Annual Report 2014（報內記 2015-03-26 呈聯邦議會；查閱 2026-12-04）,2015-03-26,https://www.snb.ch/en/publications/communication/annual-report/annrep_2014_komplett
+26,swi-2015,swissinfo.ch,Swiss National Bank scraps exchange rate ceiling,2015-01-15,https://www.swissinfo.ch/eng/euro-floor_swiss-national-bank-scraps-exchange-rate-ceiling/41217364
+26,fm-2015,Finance Magnates（轉述 FXCM 聲明）,FXCM Announces Massive $225 Million Client Negative Balance Hit Due to CHF Volatility,2015-01-16,https://www.financemagnates.com/forex/brokers/fxcm-announces-massive-hit-due-chf-volatility/
+27,oge-stock,U.S. Office of Government Ethics,Stop Trading on Congressional Knowledge Act of 2012 (STOCK Act),查閱 2026-12-04,https://www.oge.gov/Web/OGE.nsf/Resources/Stop+Trading+on+Congressional+Knowledge+Act+of+2012+(STOCK+Act)
+27,bi-2023,Business Insider（Dave Levinthal、Madison Hall；Yahoo Finance 轉載，轉載頁時間戳為 2023-01-04，審單核原署名為 2023-01-03）,78 members of Congress have violated a law designed to prevent insider trading and stop conflicts-of-interest,2023-01-04,https://finance.yahoo.com/news/75-members-congress-violated-law-160918370.html
+28,reg-2020,The Register,Arm China CEO Allen Wu fired by board,2020-06-11,https://www.theregister.com/2020/06/11/arm_china_ceo_allen_wu/
+28,caixin,Caixin Global,SoftBank's Arm Ltd. Says China CEO Fired for Serious Irregularities,2020-06-11,https://www.caixinglobal.com/2020-06-11/softbanks-arm-ltd-says-china-ceo-fired-for-serious-irregularities-101565410.html
+28,euro,Euronews（Reuters 稿）,Arm China replaces ousted CEO,2022-04-29,https://www.euronews.com/next/2022/04/29/arm-china
+28,arm-haas,Arm,Arm Appoints Rene Haas as Chief Executive Officer,2022-02-08,https://newsroom.arm.com/news/arm-appoints-rene-haas-as-chief-executive-officer
+29,psi-2002,U.S. Senate Permanent Subcommittee on Investigations（S. Prt. 107-70）,The Role of the Board of Directors in Enron's Collapse,2002-07-08,https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/html/CPRT-107SPRT80393.htm
+30,caixin,Caixin Global,SoftBank's Arm Ltd. Says China CEO Fired for 'Serious Irregularities',2020-06-11,https://www.caixinglobal.com/2020-06-11/softbanks-arm-ltd-says-china-ceo-fired-for-serious-irregularities-101565410.html
+30,register,The Register,Arm China CEO Allen Wu,2020-06-11,https://www.theregister.com/2020/06/11/arm_china_ceo_allen_wu/
+30,euronews,Euronews（Reuters 稿）,Arm China,2022-04-29,https://www.euronews.com/next/2022/04/29/arm-china
+30,arm-f1,Arm Holdings（SEC）,Form F-1 Registration Statement,2023-08-21,https://www.sec.gov/Archives/edgar/data/1973239/000119312523216983/d393891df1.htm
+31,fortune,Fortune（引 John J. Ray III 破產聲明）,"FTX bankruptcy filing: no paper trail, emoji chat",2022-11-17,https://fortune.com/2022/11/17/ftx-bankruptcy-filing-sam-bankman-fried-no-paper-trail-emoji-chat
+31,sec,U.S. SEC,SEC Charges Caroline Ellison and Gary Wang（Press Release 2022-234）,2022-12-21,https://www.sec.gov/news/press-release/2022-234
+31,cftc,U.S. CFTC,Release Number 8644-22,2022-12-21,https://www.cftc.gov/PressRoom/PressReleases/8644-22
+32,gr2000,Journal of Legal Studies（蘇黎世大學法學院所存全文）,"Uri Gneezy and Aldo Rustichini, A Fine is a Price, 29 J. Legal Stud. 1",2000-01-01,https://ius.uzh.ch/dam/jcr:b7ac977e-aa63-4bd0-bdc1-de508325fb8e/Gneezy_%20Uri%20and%20Aldo%20Rustichini_%20A%20Fine%20is%20a%20Price.pdf
+33,cnbc-eg,CNBC,"Egypt hikes interest rates by 600 basis points, pound crumbles to record low",2024-03-06,https://www.cnbc.com/2024/03/06/egypt-hikes-interest-rates-by-600-basis-points-pound-crumbles-to-record-low.html
+33,reuters-eg,Reuters（Investing.com 轉載）,"Egyptian pound stable after devaluation, IMF deal",2024-03-07,https://investing.com/news/economy/egyptian-pound-stable-after-devaluation-imf-deal-3328003
+33,arabnews,Arab News,"Egyptian pound stable after devaluation, IMF deal",2024-03-08,https://www.arabnews.pk/node/2473021/business-economy
+34,cfpb,CFPB,Prepared Remarks of Richard Cordray on Wells Fargo Enforcement Action Press Call,2016-09-08,https://www.consumerfinance.gov/archive/newsroom/prepared-remarks-richard-cordray-director-consumer-financial-protection-bureau-wells-fargo-enforcement-action-press-call/
+34,fortune2016,Fortune,Wells Fargo fined over unauthorized accounts,2016-09-08,https://fortune.com/2016/09/08/wells-fargo-credit-card/
+34,wf-proxy,Wells Fargo（SEC DEFA14A，董事會調查報告與新聞稿）,Independent Directors Release Sales Practices Investigation Report,2017-04-10,https://www.sec.gov/Archives/edgar/data/72971/000119312517118654/d375947ddefa14a.htm
+34,fed2018,Federal Reserve Board,Responding to widespread consumer abuses and compliance breakdowns by Wells Fargo,2018-02-02,https://www.federalreserve.gov/newsevents/pressreleases/enforcement20180202a.htm
+34,npr2019,NPR,Wells Fargo CEO Quits In Wake Of Consumer Financial Scandals,2019-03-28,https://www.npr.org/2019/03/28/707738077/wells-fargo-ceo-quits-in-wake-of-consumer-financial-scandals
+34,wf-8k,Wells Fargo（SEC 8-K）,Wells Fargo Names Charles W. Scharf Chief Executive Officer and President,2019-09-27,https://www.sec.gov/Archives/edgar/data/72971/000119312519256649/d813177dex991.htm
+34,fed2025,Federal Reserve Board,Wells Fargo no longer subject to asset growth restriction,2025-06-03,https://www.federalreserve.gov/newsevents/pressreleases/enforcement20250603a.htm
+35,wiki-tornetta,Wikipedia,Tornetta v. Musk,查閱 2026-12-04,https://en.wikipedia.org/wiki/Tornetta_v._Musk
+35,aljaz,Al Jazeera,Musk wins US appeal to restore 2018 Tesla pay package,2025-12-19,https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package
+35,cnbc-musk,CNBC,"Elon Musk wants more control of Tesla, seeks 25% voting power",2024-01-15,https://www.cnbc.com/2024/01/16/elon-musk-wants-more-control-of-tesla-seeks-25percent-voting-power.html
+35,rnz,RNZ（轉載 Reuters）,Tesla approves share award worth $29 billion to CEO Elon Musk,2025-08-05,https://www.rnz.co.nz/news/world/569000/tesla-approves-share-award-worth-29-billion-to-ceo-elon-musk
+35,tc,TechCrunch,Elon Musk's $56B Tesla pay package restored by Delaware Supreme Court,2025-12-19,https://techcrunch.com/2025/12/19/elon-musks-56b-tesla-pay-package-restored-by-delaware-supreme-court
+36,nij-hope,National Institute of Justice（NIJ Journal No. 266，Philip Bulman）,In Brief: Hawaii HOPE（NCJ 230416）,2010-06,https://ojp.gov/pdffiles1/nij/230416.pdf
+36,dfe-2016,"Penn State 學術庫（Lattimore et al., Criminology & Public Policy 15(4) 摘要）",Outcome Findings from the HOPE Demonstration Field Experiment,2016,https://pure.psu.edu/en/publications/outcome-findings-from-the-hope-demonstration-field-experiment-is-/
+36,crimesol-hi,NIJ CrimeSolutions,Hawaii Opportunity Probation with Enforcement (HOPE),查閱 2026-12-04,https://crimesolutions.ojp.gov/ratedprograms/hawaii-opportunity-probation-enforcement-hope
+36,crimesol-4,NIJ CrimeSolutions,Honest Opportunity Probation with Enforcement (HOPE),查閱 2026-12-04,https://crimesolutions.ojp.gov/ratedprograms/675
+37,mm-2001,"Journal of Legal Studies（Thomas B. Marvell, Carlisle E. Moody）",The Lethal Effects of Three-Strikes Laws,2001-01,https://chicagounbound.uchicago.edu/jls/vol30/iss1/4
+37,upi-2002,UPI,Study: 3-strikes laws increase homicides,2002-09-16,https://www.upi.com/Odd_News/2002/09/16/Study-3-strikes-laws-increase-homicides/23411032191348/
+37,ht-2007,"Journal of Human Resources（Eric Helland, Alexander Tabarrok）",Does Three Strikes Deter? A Nonparametric Estimation,2007-03,https://ideas.repec.org/a/uwp/jhriss/v42y2007i2p309-330.html
+38,cep-2008,Center on Education Policy（Jennifer McMurrer；NAEA 轉載本）,Instructional Time in Elementary Schools: A Closer Look at Changes for Specific Subjects,2008-02,https://arteducators-staging.s3.amazonaws.com/documents/448/bf6db6ff-3e19-4642-8f33-93415c74810b.pdf
+39,jpal,J-PAL,Group versus Individual Liability in the Philippines,查閱 2026-12-04,https://www.povertyactionlab.org/evaluation/group-versus-individual-liability-philippines
+39,repec,RePEc（Elsevier 書目）,"Giné & Karlan, Group versus individual liability: Short and long term evidence from Philippine microcredit lending groups",2014,https://econpapers.repec.org/RePEc:eee:deveco:v:107:y:2014:i:c:p:65-83
+40,roe,Wikipedia,Roe v. Wade,查閱 2026-12-04,https://en.wikipedia.org/wiki/Roe_v._Wade
+40,casey,Wikipedia,Planned Parenthood v. Casey,查閱 2026-12-04,https://en.wikipedia.org/wiki/Planned_Parenthood_v._Casey
+40,cornell,Cornell LII,"Planned Parenthood of Southeastern Pa. v. Casey, 505 U.S. 833, Part III-C",查閱 2026-12-04,https://www.law.cornell.edu/supremecourt/text/505/833
+40,dobbs,Wikipedia,Dobbs v. Jackson Women's Health Organization,查閱 2026-12-04,https://en.wikipedia.org/wiki/Dobbs_v._Jackson_Women%27s_Health_Organization
+40,scotus,Supreme Court of the United States,Justices 1789 to Present,查閱 2026-12-04,https://www.supremecourt.gov/about/members_text.aspx
+40,wiki-penny,Wikipedia,Penny debate in the United States,查閱 2026-12-04,https://en.wikipedia.org/wiki/Penny_debate_in_the_United_States
+41,gao,U.S. GAO,Banking Services: Cannabis Businesses Face Access Challenges（GAO-26-107498）,2026-08-07,https://files.gao.gov/reports/GAO-26-107498/index.html
+41,fincen-g,FinCEN,FinCEN Issues Guidance for Financial Institutions Serving Marijuana Businesses,2014-02-14,https://www.fincen.gov/news/news-releases/fincen-issues-guidance-financial-institutions-marijuana-businesses
+41,fincen-u,FinCEN,Marijuana Banking Update（Data ending 30 September 2018）,2018-09-30,https://www.fincen.gov/system/files/shared/Marijuana_Banking_Update_September_2018.pdf
+42,hr3761,Congress.gov（美國國會）,"H.R. 3761, Price Rounding Act of 1989（Introduced）",1989-11,https://www.congress.gov/101/bills/HR3761/BILLS-hr3761ih.htm
+42,wiki-penny,Wikipedia,Penny debate in the United States,查閱 2026-12-04,https://en.wikipedia.org/wiki/Penny_debate_in_the_United_States
+42,coinnews,CoinNews,Penny Costs 3.69 Cents to Make in 2024,2025-02-10,https://www.coinnews.net/2025/02/10/penny-costs-3-69-cents-to-make-in-2024/
+43,oge,U.S. Office of Government Ethics,Stop Trading on Congressional Knowledge Act of 2012 (STOCK Act),查閱 2026-12-04,https://www.oge.gov/Web/OGE.nsf/Resources/Stop+Trading+on+Congressional+Knowledge+Act+of+2012+(STOCK+Act)
+43,uscode,GovInfo（U.S. Code）,5 U.S.C. 13107,查閱 2026-12-04,https://www.govinfo.gov/link/uscode/5/13107
+43,plaw113-7,GovInfo,Public Law 113-7（S. 716）,2013-04-15,https://www.govinfo.gov/bulkdata/PLAW/113/public/PLAW-113publ7.xml
+43,bi-78,Business Insider（Yahoo News Canada 轉載）,78 members of the 117th Congress violated a federal conflicts-of-interest and financial transparency law,2023-01-03,https://ca.news.yahoo.com/77-members-117th-congress-violated-111400969.html
+44,cfpb,Consumer Financial Protection Bureau,Consumer Financial Protection Bureau Fines Wells Fargo $100 Million for Widespread Illegal Practice of Secretly Opening Unauthorized Accounts,2016-09-08,https://www.consumerfinance.gov/about-us/newsroom/consumer-financial-protection-bureau-fines-wells-fargo-100-million-widespread-illegal-practice-secretly-opening-unauthorized-accounts/
+44,cfpb-order,Consumer Financial Protection Bureau,"Consent Order, 2016-CFPB-0015, In the Matter of Wells Fargo Bank, N.A.",2016-09-08,https://files.consumerfinance.gov/f/documents/092016_cfpb_WFBconsentorder.pdf
+44,wf-board,Wells Fargo Newsroom,Wells Fargo Board Releases Findings of Independent Investigation of Retail Banking Sales Practices and Related Matters,2017-04-10,https://newsroom.wf.com/press-release/community-banking-and-small-business/wells-fargo-board-releases-findings-independent
+45,psi-rpt,U.S. Senate Permanent Subcommittee on Investigations（GPO）,The Role of the Board of Directors in Enron's Collapse（S. Prt. 107-70）,2002-07-08,https://www.govinfo.gov/content/pkg/CPRT-107SPRT80393/html/CPRT-107SPRT80393.htm
+45,psi-hrg,U.S. Senate Permanent Subcommittee on Investigations（GPO）,Hearing: The Role of the Board of Directors in Enron's Collapse（S. Hrg. 107-511）,2002-05-07,https://www.govinfo.gov/content/pkg/CHRG-107shrg80300/html/CHRG-107shrg80300.htm
+45,scotus,Supreme Court of the United States（Cornell LII）,"Arthur Andersen LLP v. United States, 544 U.S. 696",2005-05-31,https://www.law.cornell.edu/supct/html/04-368.ZS.html
+46,cnbc,CNBC,New Jersey seeks COBOL programmers to fix unemployment system,2020-04-06,https://www.cnbc.com/2020/04/06/new-jersey-seeks-cobol-programmers-to-fix-unemployment-system.html
+46,ieee,IEEE Spectrum,COBOL Programmers Answer Call to Shore Up Unemployment Benefits Systems,2020-04-10,https://spectrum.ieee.org/cobol-programmers-answer-call-unemployment-benefits-systems
+49,lh-2005,Wen Chin Li、Don Harris（International Journal of Applied Aviation Studies 5(1):65–81；Coventry University 典藏頁）,HFACS analysis of ROC Air Force aviation accidents: Reliability analysis and cross-cultural comparison,2005-03,https://pureportal.coventry.ac.uk/en/publications/hfacs-analysis-of-roc-air-force-aviation-accidents-reliability-an/
+50,kaplan,"PLOS ONE（Kaplan RM, Irvin VL）",Likelihood of Null Effects of Large NHLBI Clinical Trials Has Increased over Time,2015-08-05,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0132382
