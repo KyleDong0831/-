@@ -1110,8 +1110,11 @@ def 畫首頁(局們, 封表, 今日):
             d = b["戰"]
             n += 1
             斷 = set(d["斷點"])
-            tds = "".join(
-                f'<td{" class=\"cut\"" if k in 斷 else ""}>{優牌(d["優"].get(k, ""), d)}</td>' for k in 十維)
+            cells = []
+            for k in 十維:
+                cls = ' class="cut"' if k in 斷 else ""
+                cells.append(f'<td{cls}>{優牌(d["優"].get(k, ""), d)}</td>')
+            tds = "".join(cells)
             dn = f'{esc(d["斷方"])}：{"→".join(esc(x) for x in d["斷點"])}' if d["斷點"] else "—"
             o.append(f'<tr><td class="c0"><a href="#{景id(j)}">{esc(d["題"])}</a>'
                      f'<div class="mini">局{esc(j["fm"].get("局", ""))}・強 {esc(d["強名"])}　弱 {esc(d["弱名"])}</div></td>'
